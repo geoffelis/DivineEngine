@@ -85,8 +85,8 @@
       "sha256": "6997f5139760f7485b1a8f24f2d9159569c478f7bea70bff54d50615f60ba6bb"
     },
     "rules/upstream/DownloadDomain.list": {
-      "entries": 1964,
-      "sha256": "50f4de1bd2cae41c88bb4f456e65f337873e83777e471b367cbbd01002b87640"
+      "entries": 1968,
+      "sha256": "da02d423503daffe6c01254337fe96b076046f68a3903f370b282b33ce9352a6"
     },
     "rules/upstream/Emby.list": {
       "entries": 52,
@@ -149,16 +149,16 @@
       "sha256": "a647832aa0caae40ff96b27f0075534dac943a45f7c634f108c5ffe11de23afd"
     },
     "rules/upstream/RejectDomain.list": {
-      "entries": 146151,
-      "sha256": "721d36db5722f42f41b15e58787b14607e601038ea10a2f7b66588ba066418ed"
+      "entries": 146304,
+      "sha256": "8ffffb7bb0626346163f6bb21d9311058006eadc3781d88d60f2ee6a982d210f"
     },
     "rules/upstream/RejectDrop.list": {
       "entries": 31,
       "sha256": "1909ee65f99f29ceedd7e3361a26b5b267a11cf954db89d38b6cdce416c03a92"
     },
     "rules/upstream/RejectIP.list": {
-      "entries": 829,
-      "sha256": "7d075d35075cd70fac13bf11e4a33ee17aecbe449260dd3031efe33847241679"
+      "entries": 828,
+      "sha256": "8d879a9ffd3b1ba5f3238b6a1d761faa655695e7c9d93dd88e914aa32d2ab1b5"
     },
     "rules/upstream/RejectNoDrop.list": {
       "entries": 45,
@@ -351,7 +351,7 @@
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/non_ip/download.conf"
     },
     "downloaddomain-1": {
-      "sha256": "428058518e394fdf4d2db5f575760454ffc332fd5719b970f7d3751a6a3b00bd",
+      "sha256": "6f3447f7336729c8b50327b227d6ad20a17179ab2b98881fd595427a985a748c",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/domainset/download.conf"
     },
     "emby-1": {
@@ -411,11 +411,11 @@
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/non_ip/reject.conf"
     },
     "reject-3": {
-      "sha256": "c7c9d8002026c4df1d026cd935eb096198d7bb7f3df29f30d4054ff4f6a70640",
+      "sha256": "c0c39d84c312b0b6278ff38ef163bcc1b70c9841dfdd8375fcc0bb1b906025a2",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/ip/reject.conf"
     },
     "rejectdomain-1": {
-      "sha256": "8f09ea189eee8cd11f330e3cde33d61f4004250b4beee082132501375ea8a01c",
+      "sha256": "3311a182648e0da389805ccdac79f4b05cdc98ea7f794c675d6d594d76c1cf3f",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/domainset/reject.conf"
     },
     "rejectdrop-1": {
