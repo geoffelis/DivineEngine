@@ -361,10 +361,12 @@ dl.circleci.com
 dl.l.google.com
 dl.snipaste.com
 dl.vanadium.app
+download.cue.im
 dw.uptodown.net
 .dyn.riotcdn.net
 .edge.kernel.org
 fdisk.5play.app
+files.vmpal.com
 .finkmirrors.net
 fr2.rpmfind.net
 ftp.corbina.net
@@ -868,6 +870,7 @@ pkg.cloudflare.com
 pkgs.tailscale.com
 registry.npmjs.com
 registry.npmjs.org
+releases.astral.sh
 repo.ialab.dsu.edu
 repo.sleeping.town
 repo2.shinjiru.com

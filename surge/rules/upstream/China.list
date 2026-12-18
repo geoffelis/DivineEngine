@@ -505,6 +505,7 @@ DOMAIN-SUFFIX,feizhu.com
 DOMAIN-SUFFIX,fliggy.com
 DOMAIN-SUFFIX,futunn.com
 DOMAIN-SUFFIX,gdtimg.com
+DOMAIN-SUFFIX,goproxy.cn
 DOMAIN-SUFFIX,guancha.cn
 DOMAIN-SUFFIX,hao123.com
 DOMAIN-SUFFIX,haosou.com
@@ -916,6 +917,7 @@ DOMAIN-SUFFIX,oppomobile.com
 DOMAIN-SUFFIX,qyerstatic.com
 DOMAIN-SUFFIX,rednotecdn.com
 DOMAIN,res.viayoo.com
+DOMAIN-SUFFIX,shangri-la.com
 DOMAIN-SUFFIX,steamchina.com
 DOMAIN-SUFFIX,tianyancha.com
 DOMAIN-SUFFIX,toutiaoimg.com
@@ -1009,6 +1011,7 @@ DOMAIN,gstore.val.manlaxy.com
 DOMAIN,media.cdn.queniuqe.com
 DOMAIN,cdnstatic.tencentcs.com
 DOMAIN-SUFFIX,kingsoft-office-service.com
+DOMAIN,challenges.cloudflare-cn.com
 DOMAIN-SUFFIX,dl.delivery.mp.microsoft.com
 DOMAIN-WILDCARD,qhimgs?.com
 USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*
