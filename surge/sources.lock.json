@@ -149,8 +149,8 @@
       "sha256": "4b9573aeb9a2c465fee24aa9432ef0bc10e42db5cd319e76b6603cdaa4534bb4"
     },
     "rules/upstream/RejectDomain.list": {
-      "entries": 151993,
-      "sha256": "26597e34fc3000e536971713c3224c338336f9b038896abb55a24587b545cfb8"
+      "entries": 152189,
+      "sha256": "30b6f927cbdcea686367dff00132ae288b4c785cedae78df08e540d3bee3425c"
     },
     "rules/upstream/RejectDrop.list": {
       "entries": 31,
@@ -415,7 +415,7 @@
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/ip/reject.conf"
     },
     "rejectdomain-1": {
-      "sha256": "4672228368a469ba50dfb7fa0f0e4dfa0e5dd10baeefccd86bc7e79cb896b650",
+      "sha256": "946a5019acf690487a72561b6bd4b92ad45ff3edd2dcfdb991c65e1378ecf691",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/domainset/reject.conf"
     },
     "rejectdrop-1": {
