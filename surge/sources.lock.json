@@ -1,8 +1,8 @@
 {
   "modules": {
     "rules/upstream/AI.list": {
-      "entries": 59,
-      "sha256": "5db4ab5f44c97d4dad2fdb818e6c7e68160be2f647382658d719579d61b82332"
+      "entries": 60,
+      "sha256": "a191cddc695f7525720ae09b84bb7e2f0a5ee4c691296cf8bb9ebfd86ee7e30b"
     },
     "rules/upstream/AppStore.list": {
       "entries": 2,
@@ -53,8 +53,8 @@
       "sha256": "42ccd82cab6febca6d1dad6949982016aa1c8b2f666cf5dc622895d332d7f095"
     },
     "rules/upstream/China.list": {
-      "entries": 1073,
-      "sha256": "6e7dffbc32ca59300a12c881a6c2c6830eabebf2a81812748cc4029c52fc55b4"
+      "entries": 1076,
+      "sha256": "721a668b859ee5f8aee362e8a6a210c507f939a480d925e89d1b60e86c7dde16"
     },
     "rules/upstream/ChinaDNS.list": {
       "entries": 3,
@@ -149,8 +149,8 @@
       "sha256": "4b9573aeb9a2c465fee24aa9432ef0bc10e42db5cd319e76b6603cdaa4534bb4"
     },
     "rules/upstream/RejectDomain.list": {
-      "entries": 152430,
-      "sha256": "d1bf596b7026379489bf1c215acf6e9a6dbd20ae4c07bf363b444bf89656153d"
+      "entries": 152408,
+      "sha256": "3e84995319651b6f69e0f9e13db7db97d53269baefc9bd4a2f5a52c57271a4d1"
     },
     "rules/upstream/RejectDrop.list": {
       "entries": 31,
@@ -263,7 +263,7 @@
   },
   "sources": {
     "ai-1": {
-      "sha256": "cecfa96f2a39520713944b1779abeb576168547297087bc589b8c36c3b120c89",
+      "sha256": "0a9e0ca7dba5142ca9027a18b4f8dcada585605d218196bd28d7ac895a9f83a8",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/non_ip/ai.conf"
     },
     "apple-1": {
@@ -311,7 +311,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMax/ChinaMax.list"
     },
     "china-2": {
-      "sha256": "4dbdd0c96a5469bc8edb84f9b8adce7429d0d35ef14654b736c3e2c5e744676e",
+      "sha256": "aba4de753930ea1d3669535215c768d8433e053bc54ae633594cc2c917a0780d",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/non_ip/domestic.conf"
     },
     "china-3": {
@@ -415,7 +415,7 @@
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/ip/reject.conf"
     },
     "rejectdomain-1": {
-      "sha256": "2a124185b3e9668b9e9c0c42757f988ce3e32fda7fdada4ea8a24cd325e1d05b",
+      "sha256": "d8549b4183cb796f098973af6709261c3dbce1bdc7d7a21e08d2d21e5acc3c6a",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/domainset/reject.conf"
     },
     "rejectdrop-1": {
