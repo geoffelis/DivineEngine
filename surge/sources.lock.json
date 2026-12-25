@@ -49,8 +49,8 @@
       "sha256": "9f230308b73289ccbfb3f7a286fee5b68134e289518e7b19242c17ed830bdc2e"
     },
     "rules/upstream/CDNDomain.list": {
-      "entries": 4703,
-      "sha256": "42ccd82cab6febca6d1dad6949982016aa1c8b2f666cf5dc622895d332d7f095"
+      "entries": 4704,
+      "sha256": "526258f6c7f6490e5d9f69552ab53ded4d0dc8e2a374bf67d9b15c778f3bb35c"
     },
     "rules/upstream/China.list": {
       "entries": 1076,
@@ -149,8 +149,8 @@
       "sha256": "4b9573aeb9a2c465fee24aa9432ef0bc10e42db5cd319e76b6603cdaa4534bb4"
     },
     "rules/upstream/RejectDomain.list": {
-      "entries": 152408,
-      "sha256": "3e84995319651b6f69e0f9e13db7db97d53269baefc9bd4a2f5a52c57271a4d1"
+      "entries": 152262,
+      "sha256": "24dc225762cf03b182bfb08c16cc491ea3cced51775abdc7b4c964881a4c7f9a"
     },
     "rules/upstream/RejectDrop.list": {
       "entries": 31,
@@ -303,7 +303,7 @@
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/non_ip/cdn.conf"
     },
     "cdndomain-1": {
-      "sha256": "3eecf3e62a29461a9e764c14a99f116515b8c31680f417a96a4db91273b98350",
+      "sha256": "e90baa5e8eb1f2e549e54f32b11df275273d0195bc34cdfd6dba8d299cb79b76",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/domainset/cdn.conf"
     },
     "china-1": {
@@ -415,7 +415,7 @@
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/ip/reject.conf"
     },
     "rejectdomain-1": {
-      "sha256": "d8549b4183cb796f098973af6709261c3dbce1bdc7d7a21e08d2d21e5acc3c6a",
+      "sha256": "c317d636cb6c33796e271881f7f7fac1fd00abeae84ef948bd87d9f69f389080",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/domainset/reject.conf"
     },
     "rejectdrop-1": {
