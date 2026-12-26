@@ -39,7 +39,7 @@ Raw URL 需要能被 Surge 无认证读取。发布前新链接不会可用；�
 
 | 类别 | 模块举例 | 策略 |
 | --- | --- | --- |
-| 汇丰香港 | `rules/Proxy.list` | Automatic |
+| 汇丰香港、`board.geoffyu.com` | `rules/Proxy.list` | Automatic |
 | 其他已收录的香港银行 | `rules/Direct.list` | DIRECT |
 | 美国银行 / 支付 | `rules/Bank.list` | Bank |
 | 券商 | `rules/Trade.list` | Trade |
@@ -107,7 +107,7 @@ NoAuto 默认 Mainland，未匹配流量默认直连；希望兜底代理时，�
 | `rules/upstream/*.list` | 自动生成的应用模块，不直接编辑 |
 | `sources.json` | 下载来源、模块组合、域名 / IP 分区及排除规则 |
 | `sources.lock.json` | 原始来源哈希、生成模块哈希与条数 |
-| `routing-cases.json` | 164 个关键分流的预期结果 |
+| `routing-cases.json` | 165 个关键分流的预期结果 |
 | `scripts/sync.py` | 下载、构建、校验与清理过期模块 |
 | `scripts/routing.py` | 用于回归的有限离线匹配模型 |
 | `scripts/export_local.py` | 从个人配置生成仓库外的私有配置 |

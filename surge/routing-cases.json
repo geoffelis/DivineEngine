@@ -116,6 +116,10 @@
     "policy": "Automatic"
   },
   {
+    "host": "board.geoffyu.com",
+    "policy": "Automatic"
+  },
+  {
     "host": "www.reddit.com",
     "policy": "Automatic"
   },
