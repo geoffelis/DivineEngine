@@ -39,7 +39,8 @@ Raw URL 需要能被 Surge 无认证读取。发布前新链接不会可用；�
 
 | 类别 | 模块举例 | 策略 |
 | --- | --- | --- |
-| 香港银行 | `rules/Direct.list` | DIRECT |
+| 汇丰香港 | `rules/Proxy.list` | Automatic |
+| 其他已收录的香港银行 | `rules/Direct.list` | DIRECT |
 | 美国银行 / 支付 | `rules/Bank.list` | Bank |
 | 券商 | `rules/Trade.list` | Trade |
 | 网盘 | `rules/PikPak.list` | United States |
@@ -82,7 +83,9 @@ NoAuto 默认 Mainland，未匹配流量默认直连；希望兜底代理时，�
 
 ## 银行与券商
 
-**香港银行固定直连**。[个人直连列表](rules/Direct.list) 优先于 Bank、通用代理和兜底规则，覆盖[众安银行](https://bank.za.group/en)（含[企业网银](https://business-internet-banking.za.group/)）、[汇丰香港](https://www.hsbc.com.hk/)、[蚂蚁银行（香港）](https://www.antbank.hk/)、[恒生银行](https://www.hangseng.com/)、中银香港、东亚、Mox 等银行的指定域名及其子域名。只匹配列表中的域名，汇丰全球站和众安保险仍按原规则分流。
+**[汇丰香港](https://www.hsbc.com.hk/)走代理**。`hsbc.com.hk`、`hsbc.hk` 及其子域名通过[个人代理列表](rules/Proxy.list) 使用 `Automatic` 策略组。汇丰全球站 `www.hsbc.com` 仍按原规则分流。
+
+**其他已收录的香港银行固定直连**。[个人直连列表](rules/Direct.list) 优先于 Bank、通用代理和兜底规则，覆盖[众安银行](https://bank.za.group/en)（含[企业网银](https://business-internet-banking.za.group/)）、[蚂蚁银行（香港）](https://www.antbank.hk/)、[恒生银行](https://www.hangseng.com/)、中银香港、东亚、Mox 等银行的指定域名及其子域名。
 
 `rules/Bank.list` 和 `rules/Trade.list` 是本仓库手工维护的应用列表，同步上游时不会被覆盖，内容不包含作者注释。两者位于广告、CDN 和国内通用规则之前。Bank 和 Trade 都有独立策略组；Bank 默认选择 United States，也可单独切换为 US-ISP。
 

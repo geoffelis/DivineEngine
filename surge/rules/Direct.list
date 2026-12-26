@@ -2,13 +2,11 @@
 DOMAIN-SUFFIX,appstorrent.ru
 DOMAIN,prpr.96110.cn.com
 
-# 香港银行：众安、汇丰香港、蚂蚁银行（香港）、恒生
+# 香港银行：众安、蚂蚁银行（香港）、恒生
 DOMAIN-SUFFIX,bank.za.group
 DOMAIN-SUFFIX,zabank.com
 DOMAIN-SUFFIX,bank-invest.za.group
 DOMAIN-SUFFIX,business-internet-banking.za.group
-DOMAIN-SUFFIX,hsbc.com.hk
-DOMAIN-SUFFIX,hsbc.hk
 DOMAIN-SUFFIX,antbank.hk
 DOMAIN-SUFFIX,hangseng.com
 DOMAIN-SUFFIX,hangseng.com.hk
