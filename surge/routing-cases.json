@@ -358,6 +358,18 @@
     "policy": "DIRECT"
   },
   {
+    "host": "ant-hkbank-linkd.cn-hongkong.log.aliyuncs.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "other-project.cn-hongkong.log.aliyuncs.com",
+    "policy": "REJECT"
+  },
+  {
+    "host": "test.ant-hkbank-linkd.cn-hongkong.log.aliyuncs.com",
+    "policy": "REJECT"
+  },
+  {
     "host": "www.hangseng.com",
     "policy": "DIRECT"
   },
