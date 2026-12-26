@@ -208,6 +208,22 @@
     "policy": "Bilibili"
   },
   {
+    "host": "uoo3080b.edge.mountaintoys.cn",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "xy223x94x121x159xy.mcdn.bilivideo.cn",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "mountaintoys.cn",
+    "policy": "REJECT-NO-DROP"
+  },
+  {
+    "host": "mcdn.bilivideo.com",
+    "policy": "REJECT-NO-DROP"
+  },
+  {
     "host": "t.me",
     "policy": "Telegram"
   },

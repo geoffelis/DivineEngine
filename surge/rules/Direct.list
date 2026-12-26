@@ -2,6 +2,10 @@
 DOMAIN-SUFFIX,appstorrent.ru
 DOMAIN,prpr.96110.cn.com
 
+# 哔哩哔哩视频节点：优先于 RejectNoDrop 的 PCDN 拦截。
+DOMAIN-SUFFIX,edge.mountaintoys.cn
+DOMAIN-SUFFIX,mcdn.bilivideo.cn
+
 # 香港银行：众安、蚂蚁银行（香港）、恒生
 DOMAIN-SUFFIX,bank.za.group
 DOMAIN-SUFFIX,zabank.com

@@ -76,6 +76,7 @@ Raw URL 需要能被 Surge 无认证读取。发布前新链接不会可用；�
 - AI 的 `openai` 关键词与个人 `apple-relay` 关键词改为明确域名后缀，避免匹配无关域名。
 - 6 个地区 IP 列表只有来源标记域名，没有实际 IP，已移除；空的 global_plus 已合入 Global，不再单独同步。
 - 同一应用合并来源并去重，SubStore 单独负责 vercel.app，移除个人 Proxy 中的重复条目。
+- 哔哩哔哩视频节点 `edge.mountaintoys.cn` 和 `mcdn.bilivideo.cn` 通过个人直连列表优先于 `RejectNoDrop` 匹配。
 
 部分重叠是有意保留的：AI 优先于 GitHub / Microsoft / CDN，OneDrive 优先于 Microsoft，AppStore 优先于 Apple，应用流媒体优先于地区流媒体，个人 PayPal / PikPak 优先于直连下载。`api.github.com` 沿用 AI 来源的选择，供 Copilot 使用；普通 GitHub 域名走 Automatic。详见 [`routing-cases.json`](routing-cases.json) 的预期结果。
 
@@ -106,7 +107,7 @@ NoAuto 默认 Mainland，未匹配流量默认直连；希望兜底代理时，�
 | `rules/upstream/*.list` | 自动生成的应用模块，不直接编辑 |
 | `sources.json` | 下载来源、模块组合、域名 / IP 分区及排除规则 |
 | `sources.lock.json` | 原始来源哈希、生成模块哈希与条数 |
-| `routing-cases.json` | 160 个关键分流的预期结果 |
+| `routing-cases.json` | 164 个关键分流的预期结果 |
 | `scripts/sync.py` | 下载、构建、校验与清理过期模块 |
 | `scripts/routing.py` | 用于回归的有限离线匹配模型 |
 | `scripts/export_local.py` | 从个人配置生成仓库外的私有配置 |
