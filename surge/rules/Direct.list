@@ -1,3 +1,35 @@
 # 个人直连例外；优先于拦截和通用规则。每行不带策略名称。
 DOMAIN-SUFFIX,appstorrent.ru
 DOMAIN,prpr.96110.cn.com
+
+# 香港银行：众安、汇丰香港、蚂蚁银行（香港）、恒生
+DOMAIN-SUFFIX,bank.za.group
+DOMAIN-SUFFIX,zabank.com
+DOMAIN-SUFFIX,bank-invest.za.group
+DOMAIN-SUFFIX,business-internet-banking.za.group
+DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,hsbc.hk
+DOMAIN-SUFFIX,antbank.hk
+DOMAIN-SUFFIX,hangseng.com
+DOMAIN-SUFFIX,hangseng.com.hk
+
+# 中银香港、东亚、大新、中信国际、招商永隆、工银亚洲、建行亚洲、花旗香港、星展香港
+DOMAIN-SUFFIX,bochk.com
+DOMAIN-SUFFIX,hkbea.com
+DOMAIN-SUFFIX,dahsing.com
+DOMAIN-SUFFIX,cncbinternational.com
+DOMAIN-SUFFIX,cmbwinglungbank.com
+DOMAIN-SUFFIX,icbcasia.com
+DOMAIN-SUFFIX,asia.ccb.com
+DOMAIN-SUFFIX,citibank.com.hk
+DOMAIN-SUFFIX,dbs.com.hk
+
+# 其他香港数字银行，含更名前的域名
+DOMAIN-SUFFIX,mox.com
+DOMAIN-SUFFIX,welab.bank
+DOMAIN-SUFFIX,fusionbank.com
+DOMAIN-SUFFIX,livibank.com
+DOMAIN-SUFFIX,elebank.com
+DOMAIN-SUFFIX,airstarbank.com
+DOMAIN-SUFFIX,pingandb.com
+DOMAIN-SUFFIX,paob.com.hk

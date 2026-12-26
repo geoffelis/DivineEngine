@@ -39,7 +39,8 @@ Raw URL 需要能被 Surge 无认证读取。发布前新链接不会可用；�
 
 | 类别 | 模块举例 | 策略 |
 | --- | --- | --- |
-| 银行 / 支付 | `rules/Bank.list` | Bank |
+| 香港银行 | `rules/Direct.list` | DIRECT |
+| 美国银行 / 支付 | `rules/Bank.list` | Bank |
 | 券商 | `rules/Trade.list` | Trade |
 | 网盘 | `rules/PikPak.list` | United States |
 | AI | `AI`、`AppleIntelligence`、`Bing` | AI |
@@ -81,6 +82,8 @@ NoAuto 默认 Mainland，未匹配流量默认直连；希望兜底代理时，�
 
 ## 银行与券商
 
+**香港银行固定直连**。[个人直连列表](rules/Direct.list) 优先于 Bank、通用代理和兜底规则，覆盖[众安银行](https://bank.za.group/en)（含[企业网银](https://business-internet-banking.za.group/)）、[汇丰香港](https://www.hsbc.com.hk/)、[蚂蚁银行（香港）](https://www.antbank.hk/)、[恒生银行](https://www.hangseng.com/)、中银香港、东亚、Mox 等银行的指定域名及其子域名。只匹配列表中的域名，汇丰全球站和众安保险仍按原规则分流。
+
 `rules/Bank.list` 和 `rules/Trade.list` 是本仓库手工维护的应用列表，同步上游时不会被覆盖，内容不包含作者注释。两者位于广告、CDN 和国内通用规则之前。Bank 和 Trade 都有独立策略组；Bank 默认选择 United States，也可单独切换为 US-ISP。
 
 - **Bank → Bank**：PayPal（含静态资源、PayPal.Me、Venmo / Braintree 支付接口）、Capital One / 360、Chase、Bank of America（含静态资源）、Wells Fargo、Citi、U.S. Bank、PNC、Truist、Ally、Discover、American Express、SoFi、TD 美国网银。TD 仅收录 `tdbank.com`，不将加拿大的整个 `td.com` 强制分到美国。
@@ -100,7 +103,7 @@ NoAuto 默认 Mainland，未匹配流量默认直连；希望兜底代理时，�
 | `rules/upstream/*.list` | 自动生成的应用模块，不直接编辑 |
 | `sources.json` | 下载来源、模块组合、域名 / IP 分区及排除规则 |
 | `sources.lock.json` | 原始来源哈希、生成模块哈希与条数 |
-| `routing-cases.json` | 128 个关键分流的预期结果 |
+| `routing-cases.json` | 160 个关键分流的预期结果 |
 | `scripts/sync.py` | 下载、构建、校验与清理过期模块 |
 | `scripts/routing.py` | 用于回归的有限离线匹配模型 |
 | `scripts/export_local.py` | 从个人配置生成仓库外的私有配置 |

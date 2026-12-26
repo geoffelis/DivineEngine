@@ -322,6 +322,118 @@
     "policy": "Mainland"
   },
   {
+    "host": "bank.za.group",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "developer.bank.za.group",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.zabank.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "bank-invest.za.group",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "business-internet-banking.za.group",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "retailbank.hsbc.com.hk",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.hsbc.hk",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.antbank.hk",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "developer.antbank.hk",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.hangseng.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.hangseng.com.hk",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "transaction.bochk.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.hkbea.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.dahsing.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.cncbinternational.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.cmbwinglungbank.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.icbcasia.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.asia.ccb.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.citibank.com.hk",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.dbs.com.hk",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "mox.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.welab.bank",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.fusionbank.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.livibank.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.elebank.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.airstarbank.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.pingandb.com",
+    "policy": "DIRECT"
+  },
+  {
+    "host": "www.paob.com.hk",
+    "policy": "DIRECT"
+  },
+  {
     "host": "paypal.com",
     "policy": "Bank"
   },
@@ -511,6 +623,22 @@
   },
   {
     "host": "unrelated-bank.example.test",
+    "policy": "NoAuto"
+  },
+  {
+    "host": "www.hsbc.com",
+    "policy": "NoAuto"
+  },
+  {
+    "host": "insure.za.group",
+    "policy": "NoAuto"
+  },
+  {
+    "host": "antbank.hk.example.test",
+    "policy": "NoAuto"
+  },
+  {
+    "host": "nothangseng.com",
     "policy": "NoAuto"
   }
 ]
