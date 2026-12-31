@@ -49,12 +49,12 @@
       "sha256": "9f230308b73289ccbfb3f7a286fee5b68134e289518e7b19242c17ed830bdc2e"
     },
     "rules/upstream/CDNDomain.list": {
-      "entries": 4711,
-      "sha256": "40539e0779ea1cdf209d984b7286a6f7e9e5d4c0c645ccf2a7229f07a9a3000d"
+      "entries": 4712,
+      "sha256": "dab76bd9536fb1bd0fa2b70314e8e888224aaaeff863d5142cb60d121e7499cc"
     },
     "rules/upstream/China.list": {
-      "entries": 1123,
-      "sha256": "4fe9322eb85d7b487e3f116f7781054b26aa6489e00b9211cf5b0869d15f3cd2"
+      "entries": 1128,
+      "sha256": "bfededaa9748f52b0ecf6a18d710c585488ef61c38d3428b54a4d86ccdbd3154"
     },
     "rules/upstream/ChinaDNS.list": {
       "entries": 3,
@@ -86,7 +86,7 @@
     },
     "rules/upstream/DownloadDomain.list": {
       "entries": 1970,
-      "sha256": "7985131bb4b92ee74ee972bceaeb073d0d2505eec6932d8de7b3e766f24883f4"
+      "sha256": "dd98b072681922ba2ca91721d869df084a03f80f4dce6d6a120d32da3ade525d"
     },
     "rules/upstream/Emby.list": {
       "entries": 52,
@@ -149,8 +149,8 @@
       "sha256": "4b9573aeb9a2c465fee24aa9432ef0bc10e42db5cd319e76b6603cdaa4534bb4"
     },
     "rules/upstream/RejectDomain.list": {
-      "entries": 156333,
-      "sha256": "ae30d48e3243faaa803e3fb73809a666ed8b425813072ad0a926ce7d29973db6"
+      "entries": 156696,
+      "sha256": "1aeac1272461471618632c031736683a4f464708ebf4d62d1974d4fdee6e2759"
     },
     "rules/upstream/RejectDrop.list": {
       "entries": 31,
@@ -303,7 +303,7 @@
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/non_ip/cdn.conf"
     },
     "cdndomain-1": {
-      "sha256": "e8fd0af5c7b56ab88d416b0c694e0ceec27218620eeb8fc64e822ae3b32ce746",
+      "sha256": "76eba2bdd2ba888f8fccd8ec5114f128a5db3a950b4bda0491c736faa88c616c",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/domainset/cdn.conf"
     },
     "china-1": {
@@ -311,7 +311,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/ChinaMax/ChinaMax.list"
     },
     "china-2": {
-      "sha256": "a063d075d84e07ed93b3dd8f51a70bd474e05a8ab1c7b6fbce4751cf7b7432ec",
+      "sha256": "cbd57fb258deefef1d213ca17e96eb8a03e20fcc9fedf4b487e2cd7424f5ba2b",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/non_ip/domestic.conf"
     },
     "china-3": {
@@ -351,7 +351,7 @@
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/non_ip/download.conf"
     },
     "downloaddomain-1": {
-      "sha256": "a3fe3e873cf81d89f3c711339963cd8766012c9e8d8ad80ef63175a7b6d71bdc",
+      "sha256": "6205dc57cad6702175fa67011c10bdf8beebf58fb807ad3443f6865841b1a03f",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/domainset/download.conf"
     },
     "emby-1": {
@@ -415,7 +415,7 @@
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/ip/reject.conf"
     },
     "rejectdomain-1": {
-      "sha256": "47eb51c85702a352ad34e2738d6702c97c5ffd9ec21a48b24bb09bdc4118b03d",
+      "sha256": "893b300083659c8b02adda026e2785ac5728edc3d474dcc2e0cac0b631f14ad8",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/domainset/reject.conf"
     },
     "rejectdrop-1": {
