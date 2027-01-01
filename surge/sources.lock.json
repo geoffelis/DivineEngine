@@ -149,8 +149,8 @@
       "sha256": "4b9573aeb9a2c465fee24aa9432ef0bc10e42db5cd319e76b6603cdaa4534bb4"
     },
     "rules/upstream/RejectDomain.list": {
-      "entries": 156696,
-      "sha256": "1aeac1272461471618632c031736683a4f464708ebf4d62d1974d4fdee6e2759"
+      "entries": 156731,
+      "sha256": "355d475e9b5bd2444739d46fa43aadc8d55994ab6189deafa344ccb092220adf"
     },
     "rules/upstream/RejectDrop.list": {
       "entries": 31,
@@ -403,7 +403,7 @@
       "url": "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/OneDrive/OneDrive.list"
     },
     "reject-1": {
-      "sha256": "2ea9f390326f6a017ed8745420c6abfcf08c63ad114fc9e9db9f1805d03e7b43",
+      "sha256": "32dc203000e8d12c719421946e8d2fc3e1f354e460b7852cf8abfa906dc8b51a",
       "url": "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/rule/Surge/Adblock4limbo_surge.list"
     },
     "reject-2": {
@@ -415,7 +415,7 @@
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/ip/reject.conf"
     },
     "rejectdomain-1": {
-      "sha256": "893b300083659c8b02adda026e2785ac5728edc3d474dcc2e0cac0b631f14ad8",
+      "sha256": "466fa8aabafd119dd39dcd863a9f22630c3ff56b36879246e5cd4c96cf4b0478",
       "url": "https://raw.githubusercontent.com/SukkaLab/ruleset.skk.moe/master/List/domainset/reject.conf"
     },
     "rejectdrop-1": {
